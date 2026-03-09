@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data files (may contain sensitive financial data)
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
